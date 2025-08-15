@@ -1,0 +1,45 @@
+
+/* 1. body */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* 2. header */
+header {
+    background-color: #4CAF50; /* bạn đổi tùy ý */
+}
+
+/* 3. nav */
+nav {
+    background-color: #333;
+}
+
+/* 4. main */
+main {
+    background-color: #f0f0f0;
+    font-size: 18px;
+}
+
+/* 5. footer */
+footer {
+    background-color: #222;
+}
+
+/* 6. li */
+li {
+    display: inline-block;
+    width: 100px;
+}
+
+/* 7. h1 */
+h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    color: #ff6600;
+}
+
+/* 8. p */
+p {
+    line-height: 1.6;
+}
